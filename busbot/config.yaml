@@ -1,0 +1,8 @@
+name: "104 Bus Bot"
+description: "Telegram бот для расписания 104 автобуса"
+version: "1.0.0"
+slug: "busbot"
+init: false
+arch:
+  - amd64
+  - aarch64
