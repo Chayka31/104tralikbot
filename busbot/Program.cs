@@ -4,11 +4,19 @@ using Telegram.Bot.Types;
 using Telegram.Bot.Types.Enums;
 using Telegram.Bot.Types.ReplyMarkups;
 
+
+Environment.SetEnvironmentVariable("DOTNET_USE_POLLING_FILE_WATCHER", "true");
+
+
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
 
 // 1. Создаем веб-эндпоинт для Render и UptimeRobot
 app.MapGet("/", () => "Бот 104 автобуса работает!");
+
+
+app.MapMethods("/", new[] { "GET", "HEAD" }, () => "Бот 104 автобуса работает!");
+
 
 // 2. Берем токен из переменной окружения Render (если ее нет — берет локальный)
 string botToken = Environment.GetEnvironmentVariable("TELEGRAM_TOKEN")

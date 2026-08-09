@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("104tralikbot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1ec8a629cd5d608c530a8297e00a72ce845e9b81")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59178bf521ac1d5a7a83d4a1f1464b377d128e97")]
 [assembly: System.Reflection.AssemblyProductAttribute("104tralikbot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("104tralikbot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
