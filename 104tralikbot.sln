@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36518.9 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "104tralikbot", "104tralikbot\104tralikbot.csproj", "{9FE33F17-C961-4F3A-8837-2BAC87B61E78}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "104tralikbot", "busbot\104tralikbot.csproj", "{7A099A28-724E-832F-75F4-4FA8B19D9288}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,15 +11,15 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{9FE33F17-C961-4F3A-8837-2BAC87B61E78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{9FE33F17-C961-4F3A-8837-2BAC87B61E78}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{9FE33F17-C961-4F3A-8837-2BAC87B61E78}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{9FE33F17-C961-4F3A-8837-2BAC87B61E78}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A099A28-724E-832F-75F4-4FA8B19D9288}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A099A28-724E-832F-75F4-4FA8B19D9288}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A099A28-724E-832F-75F4-4FA8B19D9288}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A099A28-724E-832F-75F4-4FA8B19D9288}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {4DA89CAA-1D9B-487D-B330-E044AE75ED2E}
+		SolutionGuid = {B059355C-87AE-4AA2-8EF4-8F2D41CFAC40}
 	EndGlobalSection
 EndGlobal

@@ -1,12 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Andryha\\source\\repos\\104tralikbot\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{9FE33F17-C961-4F3A-8837-2BAC87B61E78}|104tralikbot\\104tralikbot.csproj|c:\\users\\andryha\\source\\repos\\104tralikbot\\104tralikbot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9FE33F17-C961-4F3A-8837-2BAC87B61E78}|104tralikbot\\104tralikbot.csproj|solutionrelative:104tralikbot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -14,7 +9,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -31,19 +26,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Andryha\\source\\repos\\104tralikbot\\104tralikbot\\Program.cs",
-              "RelativeDocumentMoniker": "104tralikbot\\Program.cs",
-              "ToolTip": "C:\\Users\\Andryha\\source\\repos\\104tralikbot\\104tralikbot\\Program.cs",
-              "RelativeToolTip": "104tralikbot\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-08T18:45:02.269Z",
-              "EditorCaption": ""
             }
           ]
         }

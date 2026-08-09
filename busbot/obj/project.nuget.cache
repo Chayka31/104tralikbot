@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "5X/lpnDHVYc=",
+  "dgSpecHash": "1t5u+XFVZ80=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Andryha\\source\\repos\\104tralikbot\\104tralikbot\\104tralikbot.csproj",
+  "projectFilePath": "C:\\Users\\Andryha\\source\\repos\\104tralikbot\\busbot\\104tralikbot.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Andryha\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
     "C:\\Users\\Andryha\\.nuget\\packages\\microsoft.extensions.options\\8.0.0\\microsoft.extensions.options.8.0.0.nupkg.sha512",

@@ -7,7 +7,8 @@ RUN dotnet restore
 COPY . ./
 RUN dotnet publish -c Release -o /app/out
 
-FROM mcr.microsoft.com/dotnet/runtime:8.0 AS final
+# ВАЖНО: Используем aspnet:8.0 вместо runtime:8.0
+FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS final
 WORKDIR /app
 COPY --from=build /app/out .
 
