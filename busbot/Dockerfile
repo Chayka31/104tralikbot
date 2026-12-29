@@ -5,11 +5,15 @@ COPY *.csproj ./
 RUN dotnet restore
 
 COPY . ./
-RUN dotnet publish -c Release -o /app/out
+RUN dotnet publish -c Release -o /app/out --no-restore
 
-# ВАЖНО: Используем aspnet:8.0 вместо runtime:8.0
 FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS final
 WORKDIR /app
+
+ENV DOTNET_USE_POLLING_FILE_WATCHER=true \
+    DOTNET_HOSTBUILDER__RELOADCONFIGONCHANGE=false
+
 COPY --from=build /app/out .
 
+EXPOSE 10000
 ENTRYPOINT ["dotnet", "104tralikbot.dll"]
