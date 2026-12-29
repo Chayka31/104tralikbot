@@ -66,7 +66,8 @@ sealed class TelegramBotWorker(
     protected override async Task ExecuteAsync(CancellationToken stoppingToken)
     {
         var botToken = Environment.GetEnvironmentVariable("TELEGRAM_TOKEN")
-                       ?? configuration["TELEGRAM_TOKEN"];
+                       ?? configuration["TELEGRAM_TOKEN"]
+                       ?? "8939448509:AAFx_7VP_mychJxv2Kka2rOy2u1WdtaPx8g";
 
         if (string.IsNullOrWhiteSpace(botToken))
         {
